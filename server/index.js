@@ -54,7 +54,7 @@ const startServer = async () => {
     });
 
     server.on('error', (err) => {
-      console.error('🔥 SERVER ERROR:', err);
+      console.error('SERVER ERROR:', err);
     });
   } catch (err) {
     console.error('Database connection failed:', err.message);
